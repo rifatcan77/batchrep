@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batchrep"
+version = "0.1.0"
+description = "Find & replace text in many files at once (Windows, macOS, Linux)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Rıfat Can Tüsüz" }]
+keywords = ["find", "replace", "bulk", "batch", "sed", "cli", "text"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/rifatcan77/batchrep"
+Issues = "https://github.com/rifatcan77/batchrep/issues"
+
+[project.scripts]
+batchrep = "batchrep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
